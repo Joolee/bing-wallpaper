@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-11-30 | [Pont de Sommarøy vu du ciel, Tromsø, Norvège (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_FR-CA8921166014_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-11-29 | [Vieille Ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_FR-CA8756613835_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-28 | [Butte au coucher du soleil, Face Canyon, Lac Powell, Utah, États-Unis (© Jeff Foott/Minden)](https://cn.bing.com/th?id=OHR.FaceCanyon_FR-CA8559464645_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
