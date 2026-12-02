@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-03 | [A cidade histórica de Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_PT-BR7022481952_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-01 | [O Quiraing, Trotternish, Ilha de Skye, Escócia (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_PT-BR3981040674_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-30 | [Ponte Sommarøy vista de cima, Tromso, Noruega (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_PT-BR9968401323_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
