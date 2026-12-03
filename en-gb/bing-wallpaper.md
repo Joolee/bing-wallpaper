@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-04 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-GB5925866069_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-03 | [The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-GB2954604986_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-01 | [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-GB0968932187_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

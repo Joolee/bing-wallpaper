@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-03 | [Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-02 | [Cité historique de la Valette, Malte (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-30 | [Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

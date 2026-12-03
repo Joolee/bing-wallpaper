@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-03 | [アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-02 | [歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-01 | [コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
