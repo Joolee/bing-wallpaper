@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-05 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-IN9001508760_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-04 | [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheetahLove_EN-IN8834942764_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-03 | [Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-IN3320512938_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
