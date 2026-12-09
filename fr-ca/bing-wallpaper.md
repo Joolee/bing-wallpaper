@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-10 | [Temple d’Apollon à Sidé, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_FR-CA1099308589_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-09 | [Forêt enneigée sous les aurores boréales, Levi, Laponie, Finlande (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.LaplandTree_FR-CA0908659564_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-08 | [Lac Moraine, parc national Banff, Canada (© sara_winter/Getty Images)](https://cn.bing.com/th?id=OHR.BNPsunrise_FR-CA0662690993_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
