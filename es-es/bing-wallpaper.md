@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-12 | [Flor de Pascua (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-09 | [Templo de Apolo en Side, Antalya, Turquía (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-08 | [Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

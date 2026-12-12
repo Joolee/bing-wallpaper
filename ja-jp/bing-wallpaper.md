@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-12 | [ポインセチア (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-10 | [夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-09 | [アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
