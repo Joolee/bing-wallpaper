@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-13 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_EN-IN8318467270_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-12 | [Poinsettia plant (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-IN8015772201_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-10 | [Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-IN0057116297_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

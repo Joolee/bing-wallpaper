@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-13 | [Poinsettia (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_FR-CA6447056355_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-12 | [Vue panoramique des sommets de l’Himalaya depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)](https://cn.bing.com/th?id=OHR.ChoptaTrek_FR-CA6286941543_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-10 | [Temple d’Apollon à Sidé, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_FR-CA1099308589_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-13 | [Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-12 | [Weihnachtsstern (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-09 | [Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
