@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-14 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_EN-GB6155029168_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-13 | [Poinsettia plant (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-10 | [Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://cn.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
