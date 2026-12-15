@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-15 | [Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-13 | [Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-12 | [Poinsettia, l’étoile de Noël (© egiadone/Getty Images)](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
