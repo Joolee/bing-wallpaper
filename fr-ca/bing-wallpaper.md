@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-16 | [Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_FR-CA7047805904_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-15 | [Sizerin flammé perché dans un aulne sous une tempête de neige, New York, États-Unis (© Marie Read/Minden Pictures)](https://cn.bing.com/th?id=OHR.CarduelisFlammea_FR-CA6853780943_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-14 | [Chevaux islandais au coucher du soleil (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_FR-CA6640327592_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

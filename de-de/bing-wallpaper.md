@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-16 | [Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-15 | [Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-13 | [Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
