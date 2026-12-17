@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-18 | [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-IN1826301450_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-17 | [First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-16 | [Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_EN-IN0523738690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
