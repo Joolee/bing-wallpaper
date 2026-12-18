@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-19 | [Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-IN2138001279_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-18 | [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-IN1826301450_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-17 | [First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-IN1116536654_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
