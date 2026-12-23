@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-24 | [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-CA5313966107_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-23 | [Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-CA5142157903_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-22 | [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-CA4958077309_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 

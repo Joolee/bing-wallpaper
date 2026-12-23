@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-24 | [Le Dome, Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_FR-CA9210174376_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-23 | [Illuminations de Noël au phare de Cape Neddick, Maine, États-Unis (© DenisTangneyJr/Getty Images)](https://cn.bing.com/th?id=OHR.HolidayNeddick_FR-CA8955420489_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-22 | [Le pont aux Dix-Sept-Arches sur le lac Kunming, au Palais d’Été de Pékin, Chine (© bingdian/Getty Images)](https://cn.bing.com/th?id=OHR.KunmingSolstice_FR-CA8481470018_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
