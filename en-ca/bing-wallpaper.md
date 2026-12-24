@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-25 | [Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://cn.bing.com/th?id=OHR.SantaStockings_EN-CA3313528274_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-24 | [The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-CA5313966107_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-23 | [Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-CA5142157903_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
