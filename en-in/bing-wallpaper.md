@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2027-01-01 | [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_EN-IN0702760887_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-12-31 | [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://cn.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-12-30 | [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-IN1989606499_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
